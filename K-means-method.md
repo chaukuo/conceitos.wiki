@@ -2,7 +2,9 @@ Welcome to the conceitos wiki!
 
 In clustering method, a dissimilarity (difference) measure, e.g, euclidean distantce, to find similarities. 
 
-K-means is a cluster method analysis that does groups observations by minimizing Euclidean distances between them. "_Euclidean distances are analagous to measuring the hypotenuse of a triangle, where the differences between two observations on two variables (x and y) are plugged into the Pythagorean equation to solve for the shortest distance between the two points (length of the hypotenuse)_" (Public Health, Columbia University).
+K-means is a cluster method analysis that does groups observations by minimizing Euclidean distances between them. "_Euclidean distances are analagous to measuring the hypotenuse of a triangle, where the differences between two observations on two variables (x and y) are plugged into the Pythagorean equation to solve for the shortest distance between the two points (length of the hypotenuse)_".  (Public Health, Columbia University). K-means by default aims to minimize within-group sum of squared error as measured by Euclidean distances
+
+"_K-means clustering requires all variables to be continuous. K-means clustering also requires a priori specification of the number of clusters, k. Though this can be done empirically with the data (using a screeplot to graph within-group SSE against each cluster solution), the decision should be driven by theory, and improper choices can lead to erroneous clusters_"
 
 According to Tiago Mendonça, K-means cluster method can be used to: (i) customer segmentation, (ii) outlier detection, (iii) search engine and (iv) image segmentation.
 
@@ -11,6 +13,8 @@ How K means is calculated
 The first step is to assign a number for a center, called k. Thus, if a k = 2 is choosen, then the next step is to group data points in a manner that, in the end, we will end up with 2 clusters, i.e, red and green, balls and triangles or papers and scissors. But how the data is aggregated as to become a group, using K-means method?
 
 For each datapoint an average is calculated 
+
+Many techniques exist for validating results from cluster analysis, including internally with cross-validation or bootstrapping, validating on conceptual groups theorized a priori or with expert opinion, or external validation with separate datasets
 
 Bibliography
 
