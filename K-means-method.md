@@ -1,8 +1,12 @@
 Welcome to the conceitos wiki!
 
-In clustering method, a dissimilarity (difference) measure, e.g, euclidean distantce, to find similarities. 
+In clustering method, a dissimilarity (difference) measure, e.g, euclidean distantce, to find similarities.  
+
+Clustering is an unsupervised learning technique. It is the task of grouping together a set of objects in a way that objects in the same cluster are more similar to each other than to objects in other clusters. Clustering is mainly used for exploratory data mining. It is used in many fields such as machine learning, pattern recognition, image analysis, information retrieval, bio-informatics, data compression, and computer graphics
 
 K-means is a cluster method analysis that does groups observations by minimizing Euclidean distances between them. "_Euclidean distances are analagous to measuring the hypotenuse of a triangle, where the differences between two observations on two variables (x and y) are plugged into the Pythagorean equation to solve for the shortest distance between the two points (length of the hypotenuse)_".  (Public Health, Columbia University). K-means by default aims to minimize within-group sum of squared error as measured by Euclidean distances
+
+K-means clustering is the most commonly used unsupervised machine learning algorithm for dividing a given dataset into k clusters. Here, k represents the number of clusters and must be provided by the user
 
 "_K-means clustering requires all variables to be continuous. K-means clustering also requires a priori specification of the number of clusters, k. Though this can be done empirically with the data (using a screeplot to graph within-group SSE against each cluster solution), the decision should be driven by theory, and improper choices can lead to erroneous clusters_"
 
