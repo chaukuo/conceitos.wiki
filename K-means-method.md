@@ -22,6 +22,12 @@ For each datapoint an average is calculated
 
 Many techniques exist for validating results from cluster analysis, including internally with cross-validation or bootstrapping, validating on conceptual groups theorized a priori or with expert opinion, or external validation with separate datasets
 
+Specify the number of clusters (K) to be created (by the analyst)
+Select randomly k objects from the dataset as the initial cluster centers or means
+Assigns each observation to their closest centroid, based on the Euclidean distance between the object and the centroid
+For each of the k clusters update the cluster centroid by calculating the new mean values of all the data points in the cluster. The centoid of a Kth cluster is a vector of length p containing the means of all variables for the observations in the kth cluster; p is the number of variables.
+Iteratively minimize the total within sum of square. That is, iterate steps 3 and 4 until the cluster assignments stop changing or the maximum number of iterations is reached. By default, the R software uses 10 as the default value for the maximum number of iterations.
+
 Bibliography
 
 https://www.publichealth.columbia.edu/research/population-health-methods/k-means-cluster-analysis
