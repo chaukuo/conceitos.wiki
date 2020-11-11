@@ -6,6 +6,8 @@ K-means is a cluster method analysis that does groups observations by minimizing
 
 "_K-means clustering requires all variables to be continuous. K-means clustering also requires a priori specification of the number of clusters, k. Though this can be done empirically with the data (using a screeplot to graph within-group SSE against each cluster solution), the decision should be driven by theory, and improper choices can lead to erroneous clusters_"
 
+"_At the minimum, all cluster centres are at the mean of their Voronoi sets (the set of data points which are nearest to the cluster centre)_"
+
 According to Tiago Mendonça, K-means cluster method can be used to: (i) customer segmentation, (ii) outlier detection, (iii) search engine and (iv) image segmentation.
 
 How K means is calculated
@@ -21,3 +23,4 @@ Bibliography
 https://www.publichealth.columbia.edu/research/population-health-methods/k-means-cluster-analysis
 https://tiagomendonca.github.io/mpa05/#8
 Shirkhorshidi, Ali Seyed, Aghabozorgi, Saeed, Wah, Teh Ying: "A Comparison Study on Similarity and Dissimilarity Measures in Clustering Continuous Data", 2015 (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0144059)
+https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/kmeans
