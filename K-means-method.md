@@ -29,3 +29,4 @@ https://tiagomendonca.github.io/mpa05/#8
 Shirkhorshidi, Ali Seyed, Aghabozorgi, Saeed, Wah, Teh Ying: "A Comparison Study on Similarity and Dissimilarity Measures in Clustering Continuous Data", 2015 (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0144059)
 https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/kmeans
 https://www.datacamp.com/community/tutorials/k-means-clustering-r#kmeans
+https://www.datanovia.com/en/lessons/k-means-clustering-in-r-algorith-and-practical-examples/
