@@ -36,3 +36,4 @@ Shirkhorshidi, Ali Seyed, Aghabozorgi, Saeed, Wah, Teh Ying: "A Comparison Study
 https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/kmeans
 https://www.datacamp.com/community/tutorials/k-means-clustering-r#kmeans
 https://www.datanovia.com/en/lessons/k-means-clustering-in-r-algorith-and-practical-examples/
+https://towardsdatascience.com/unsupervised-learning-and-data-clustering-eeecb78b422a
