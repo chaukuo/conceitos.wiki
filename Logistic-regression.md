@@ -17,12 +17,14 @@ log (p(X) / 1 − p(X)) = β0 + β1X (L.R 3)
 
 However, because the relationship between p(X) and X in (L.R 3) is not a straight line, β1 does not correspond to the change in p(X) associated with a one-unit increase in X, as is the interpretation in a linear regression model.
 
-If β1 is positive then increasing X will be associated with increasing p(X), and if β1 is negative then increasing X will be associated with decreasing p(X)
+If β1 is positive then increasing X will be associated with increasing p(X), and if β1 is negative then increasing X will be associated with decreasing p(X). The logistic function will always produce an S-shaped curve.
 
 Just reminding that, the linear regression function is given as:
 
 f(x) = a + beta*X (L.R 2)
 
-In order to  fit the function L.R 1 , maximum likelihood is the methodology behind. 
+In order to  fit the function L.R 1 , maximum likelihood is the methodology behind. That is, the estimates βˆ0 and βˆ1 are chosen to maximize this likelihood function.
 
-The logistic function will always produce an S-shaped
+Estimating the regression coefficients
+
+The coefficients β0 and β1 in (L.R 1) are unknown, and must be estimated based on the available training data
