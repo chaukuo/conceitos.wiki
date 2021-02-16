@@ -9,6 +9,11 @@ p(X) = eβ0+β1X /(1 + eβ0+β1X) (L.R 1)
 
 , which can be transformed to:
 
+p(X)/1 − p(X) = eβ0+β1X (L.R 12)
+
+By taking the logarithm of both sides of (4.3), we arrive at:
+
+log (p(X) / 1 − p(X)) = β0 + β1X
 
 Just reminding that, the linear regression function is given as:
 
