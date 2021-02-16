@@ -17,6 +17,8 @@ log (p(X) / 1 − p(X)) = β0 + β1X (L.R 3)
 
 However, because the relationship between p(X) and X in (L.R 3) is not a straight line, β1 does not correspond to the change in p(X) associated with a one-unit increase in X, as is the interpretation in a linear regression model.
 
+If β1 is positive then increasing X will be associated with increasing p(X), and if β1 is negative then increasing X will be associated with decreasing p(X)
+
 Just reminding that, the linear regression function is given as:
 
 f(x) = a + beta*X (L.R 2)
