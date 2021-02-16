@@ -1,0 +1,19 @@
+In general, linear regressions are not appropriate in qualitative situations. Why not? Let's take a example of three types of disease, cancer, diabetes and obesity. Using linear regression model, it would rank or order the predictors, which is not the case when one wants to know the probability that a person will fall into one of the three diseases.
+Logistic regression is usually applied to classification models, i.e, yes or no, 0 or 1. Also, the logistic regression doesn't result in a direct response value, for example, a beta, but the probability that the dependent variable belongs to a category 0 or 1. Thus, for example, a credit company wants to know the probability of a potential client to default, which probability can be given as:
+
+Pr(default = Yes|balance) 
+
+We must model p(X) using a function that gives outputs between 0 and 1 for all values of X. Many functions meet this description. In logistic regression, we use the logistic function:
+
+p(X) = eβ0+β1X /(1 + eβ0+β1X) (L.R 1)
+
+, which can be transformed to:
+
+
+Just reminding that, the linear regression function is given as:
+
+f(x) = a + beta*X (L.R 2)
+
+In order to  fit the function L.R 1 , maximum likelihood is the methodology behind. 
+
+The logistic function will always produce an S-shaped
