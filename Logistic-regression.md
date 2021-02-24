@@ -35,3 +35,5 @@ Estimate represents the regression coefficients value. Here, the regression coef
 Std. Error represents the standard error associated with the regression coefficients.
 z value is analogous to t-statistics in multiple regression output. z value > 2 implies the corresponding variable is significant.
 p value determines the probability of significance of predictor variables. With 95% confidence level, a variable having p < 0.05 is considered an important predictor. The same can be inferred by observing stars against p value.
+
+ROC stands for Receiver Operating Characteristics, and it is used to evaluate the prediction accuracy of a classifier model. ROC curve is a metric describing the trade-off between the sensitivity (true positive rate, TPR) and specificity (false positive rate, FPR) of a prediction in all probability cutoffs (thresholds)
