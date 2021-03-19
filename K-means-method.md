@@ -1,4 +1,3 @@
-Welcome to the conceitos wiki!
 
 In clustering method, a dissimilarity (difference) measure, e.g, euclidean distantce, to find similarities.  
 
