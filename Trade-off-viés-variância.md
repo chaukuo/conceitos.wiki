@@ -1,4 +1,4 @@
-Quando se trata de modelos estatísticos de previsão, um conceito fundamental a ser sempre considerado é o de trade-off entre viés e variância do erro quadrado médio, dada pela equação: 
+Quando se trata de modelos estatísticos de previsão e modelos supervisionados (para cada observação de uma preditora, há uma resposta y associada), um conceito fundamental a ser sempre considerado é o de trade-off entre viés e variância do erro quadrado médio, dada pela equação: 
 
 E[(Y−^g(X))2]=∫(Viés2[^g(x)] + Var[^g(x)])dFX(x)+σ2
 
