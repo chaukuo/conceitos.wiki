@@ -1,4 +1,4 @@
-Deve-se salientar que a diferença em comparação à Floresta Aleatória é de que o AdaBoost: 
+Deve-se salientar que a diferença em comparação à Floresta Aleatória é de que o AdaBoost ou Boosting: 
 
 (i)	contempla árvores de somente um nó em duas folhas (cada árvore esta chamadas de stump, ou weak learners)
 (ii)	cada árvore pode utilizar somente uma variável para fazer a decisão
